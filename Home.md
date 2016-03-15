@@ -26,6 +26,6 @@
 <a href="https://plus.google.com/110534342913988649337"><img src="https://7527c4d48c8e7643a44ef42df059e7b2f0c1e660.googledrive.com/host/0B_rZIJGWcoyIQ3Y4RkE0Ry1SV3M/google+_45x45.jpg"></a>
 <a href="https://www.facebook.com/ukr.prayers"><img src="https://7527c4d48c8e7643a44ef42df059e7b2f0c1e660.googledrive.com/host/0B_rZIJGWcoyIQ3Y4RkE0Ry1SV3M/facebook_45x45.jpg"></a>
 <a href="https://twitter.com/taras_shevchuk"><img src="https://7527c4d48c8e7643a44ef42df059e7b2f0c1e660.googledrive.com/host/0B_rZIJGWcoyIQ3Y4RkE0Ry1SV3M/twitter_45x45.jpg"></a>
-<a href="https://play.google.com/store/apps/details?id=com.tshevchuk.prayer"><img src="http://developer.android.com/images/brand/uk_generic_rgb_wo_45.png"></a> 
+<a href="https://play.google.com/store/apps/details?id=com.tshevchuk.prayer"><img src="https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIcVJ3UDlrMFhvZVE"></a> 
 <a href="http://www.amazon.com/gp/product/B00MCLOQAA"><img src="https://7527c4d48c8e7643a44ef42df059e7b2f0c1e660.googledrive.com/host/0B_rZIJGWcoyIQ3Y4RkE0Ry1SV3M/Amazon%20App%20Store.jpg" width="45" height="45"/></a>
 <a href="https://drive.google.com/folderview?id=0B_rZIJGWcoyIYURBN1NWc2g1dDA&usp=sharing"><img src="https://7527c4d48c8e7643a44ef42df059e7b2f0c1e660.googledrive.com/host/0B_rZIJGWcoyIQ3Y4RkE0Ry1SV3M/drive.png" width="45" height="45"/></a>
