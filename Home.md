@@ -29,3 +29,4 @@
 <a href="https://play.google.com/store/apps/details?id=com.tshevchuk.prayer"><img src="https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIcVJ3UDlrMFhvZVE" height="45"></a> 
 <a href="http://www.amazon.com/gp/product/B00MCLOQAA"><img src="https://7527c4d48c8e7643a44ef42df059e7b2f0c1e660.googledrive.com/host/0B_rZIJGWcoyIQ3Y4RkE0Ry1SV3M/Amazon%20App%20Store.jpg" width="45" height="45"/></a>
 <a href="https://drive.google.com/folderview?id=0B_rZIJGWcoyIYURBN1NWc2g1dDA&usp=sharing"><img src="https://7527c4d48c8e7643a44ef42df059e7b2f0c1e660.googledrive.com/host/0B_rZIJGWcoyIQ3Y4RkE0Ry1SV3M/drive.png" width="45" height="45"/></a>
+<a href="https://goo.gl/spaces/s89kXqQSbNWP5N7H6"><img src="https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIU0lzM2RQVTB2VE0" width="45" height="45"/></a>
