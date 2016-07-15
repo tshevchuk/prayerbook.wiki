@@ -9,3 +9,4 @@
 
 *** Довідка
 - [[https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DDesktop&hl=uk&oco=1][Як додати чийсь календар Google - Календар Довідка]]
+- [[https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DAndroid&hl=uk&oco=1][Як додати чийсь календар Google на пристрій Android - Календар Довідка]]
