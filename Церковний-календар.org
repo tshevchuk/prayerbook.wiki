@@ -7,6 +7,10 @@
 |Церковний календар УГКЦ пости та загальниці|[[https://calendar.google.com/calendar/embed?src=9v90l378dk2fk8lv877jq12ig4%40group.calendar.google.com&ctz=Europe/Kiev][HTML]]|[[https://calendar.google.com/calendar/ical/9v90l378dk2fk8lv877jq12ig4%40group.calendar.google.com/public/basic.ics][ICAL]]|
 
 
+[[https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIRGYxSUFlQ080dGc][https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIRGYxSUFlQ080dGc]]
+
+
+
 *** Довідка
 - [[https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DDesktop&hl=uk&oco=1][Як додати чийсь календар Google - Календар Довідка]]
 - [[https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DAndroid&hl=uk&oco=1][Як додати чийсь календар Google на пристрій Android - Календар Довідка]]
