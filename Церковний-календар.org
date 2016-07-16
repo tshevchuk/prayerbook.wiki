@@ -1,4 +1,4 @@
-Додати церковні календарі до свого Google календаря можна за допомогою наступних посилань:
+[[https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIRGYxSUFlQ080dGc]]Додати церковні календарі до свого Google календаря можна за допомогою наступних посилань:
 
 | Календар | Веб-переглядач (HTML) | Google Календар (ICAL) |
 |--|--|--|
@@ -9,7 +9,7 @@
 
 [[https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIRGYxSUFlQ080dGc][https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIRGYxSUFlQ080dGc]]
 
-
+[[https://drive.google.com/uc?export=download&id=0B_rZIJGWcoyIRGYxSUFlQ080dGc]]
 
 *** Довідка
 - [[https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DDesktop&hl=uk&oco=1][Як додати чийсь календар Google - Календар Довідка]]
