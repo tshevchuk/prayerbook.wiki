@@ -19,7 +19,7 @@
 Молитви і християнські тексти українською мовою (УГКЦ).
 Програма з відкритим кодом. Без реклами. Не потребує постійного з’єднання з Інтернет. Ставиться на SD-картку і тому не вимагає багато пам’яті на смартфоні.
 
-Старіші версії програми доступні [https://drive.google.com/folderview?id=0B_rZIJGWcoyIYURBN1NWc2g1dDA&usp=sharing](тут)
+Старіші версії програми доступні [тут](https://drive.google.com/folderview?id=0B_rZIJGWcoyIYURBN1NWc2g1dDA&usp=sharing)
 
 Із питаннями та пропозиціями прохання звертатися до Тараса Шевчука <a href="mailto:taras.shevchuk@gmail.com?Subject=Молитовник">taras.shevchuk@gmail.com</a>
 
