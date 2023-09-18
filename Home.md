@@ -1,4 +1,4 @@
-Програма для [OS Android](https://play.google.com/store/apps/details?id=com.tshevchuk.prayer), містить наступні молитви та тексти:
+[Додаток для OS Android](https://play.google.com/store/apps/details?id=com.tshevchuk.prayer), містить наступні молитви та тексти:
 * Щоденні молитви
 * Ранішні молитви
 * Вечірні молитви
