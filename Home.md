@@ -23,8 +23,8 @@
 
 Із питаннями та пропозиціями прохання звертатися до Тараса Шевчука <a href="mailto:taras.shevchuk@gmail.com?Subject=Молитовник">taras.shevchuk@gmail.com</a>
 
-<a href="https://www.facebook.com/ukr.prayers">Facebook</a>
-<a href="https://twitter.com/taras_shevchuk">Twitter</a>
-<a href="https://play.google.com/store/apps/details?id=com.tshevchuk.prayer">Google Play</a> 
-<a href="http://www.amazon.com/gp/product/B00MCLOQAA">Amazon</a>
+<a href="https://www.facebook.com/ukr.prayers">Facebook</a> | 
+<a href="https://twitter.com/taras_shevchuk">Twitter</a> | 
+<a href="https://play.google.com/store/apps/details?id=com.tshevchuk.prayer">Google Play</a>  | 
+<a href="http://www.amazon.com/gp/product/B00MCLOQAA">Amazon</a> | 
 <a href="https://drive.google.com/folderview?id=0B_rZIJGWcoyIYURBN1NWc2g1dDA&usp=sharing">Google Drive - Downloads</a>
